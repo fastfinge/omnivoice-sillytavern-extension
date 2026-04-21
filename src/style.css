@@ -1,12 +1,145 @@
-.omv-panel { display:flex; flex-direction:column; gap:12px; padding:12px; }
-.omv-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
-.omv-actions { display:flex; flex-wrap:wrap; gap:8px; }
-.omv-field { display:flex; flex-direction:column; gap:6px; }
-.omv-field input, .omv-field select, .omv-field textarea { width:100%; }
+.omv-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 12px;
+    color: var(--SmartThemeBodyColor);
+}
+.omv-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 12px;
+}
+.omv-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 8px;
+    align-items: stretch;
+}
+.omv-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.omv-field > span {
+    color: var(--SmartThemeBodyColor);
+    font-size: 0.93rem;
+    line-height: 1.35;
+}
+.omv-field input:not([type="checkbox"]),
+.omv-field select,
+.omv-field textarea { width:100%; box-sizing:border-box; }
+.omv-field input:not([type="checkbox"]):not([type="file"]),
+.omv-field select,
+.omv-field textarea {
+    min-height: 2.5rem;
+    padding: 0.625rem 0.75rem;
+    border: 1px solid var(--SmartThemeBorderColor);
+    border-radius: 8px;
+    background-color: var(--black30a);
+    color: var(--SmartThemeBodyColor);
+}
+.omv-field textarea {
+    min-height: 6rem;
+    resize: vertical;
+}
+.omv-field input::placeholder,
+.omv-field textarea::placeholder {
+    color: var(--white50a);
+    opacity: 1;
+}
+.omv-field input:focus,
+.omv-field select:focus,
+.omv-field textarea:focus {
+    outline: 1px solid var(--SmartThemeQuoteColor);
+    border-color: var(--SmartThemeQuoteColor);
+}
+.omv-field input[type="file"] {
+    color: var(--SmartThemeBodyColor);
+}
+.omv-field input[type="file"]::file-selector-button {
+    margin-right: 0.75rem;
+}
+.omv-field input[type="checkbox"] {
+    width: auto;
+    margin: 0 0.45rem 0 0;
+    accent-color: var(--SmartThemeQuoteColor);
+    vertical-align: middle;
+}
+.omv-field > span:has(input[type="checkbox"]) {
+    display: inline-flex;
+    align-items: center;
+}
+.omv-actions .menu_button {
+    min-height: 2.5rem;
+    width: 100%;
+    justify-content: center;
+    text-align: center;
+    line-height: 1.25;
+}
 .omv-status { font-size:0.95em; opacity:0.9; }
 .omv-audio { width:100%; }
-.omv-section { border:1px solid rgba(127,127,127,.25); border-radius:8px; padding:12px; }
-.omv-section h3, .omv-section h4 { margin:0 0 10px 0; }
-.omv-clone-row { border:1px solid rgba(127,127,127,.2); border-radius:8px; padding:10px; margin:8px 0; }
-.omv-note { opacity:0.85; font-size:0.95em; }
+.omv-section {
+    display: grid;
+    gap: 12px;
+    border: 1px solid rgba(127,127,127,.25);
+    border-radius: 10px;
+    padding: 14px;
+    background: color-mix(in srgb, var(--black30a) 70%, transparent);
+}
+.omv-section h3, .omv-section h4 {
+    margin: 0;
+    font-size: 1rem;
+    line-height: 1.3;
+}
+.omv-clone-row {
+    border: 1px solid rgba(127,127,127,.2);
+    border-radius: 8px;
+    padding: 10px;
+    margin: 8px 0;
+    background-color: color-mix(in srgb, var(--black30a) 80%, transparent);
+}
+.omv-note {
+    opacity: 0.85;
+    font-size: 0.92rem;
+    line-height: 1.45;
+}
+.omv-panel button:not(.menu_button) {
+    border: 1px solid var(--SmartThemeBorderColor);
+    border-radius: 8px;
+    background-color: var(--black30a);
+    color: var(--SmartThemeBodyColor);
+}
+.omv-section > .omv-field:last-of-type,
+.omv-section > .omv-actions:last-of-type {
+    margin-bottom: 0;
+}
+#omv_savedClones:empty {
+    display: none;
+}
+#omv_status {
+    padding: 0.75rem 0.875rem;
+    border: 1px solid var(--SmartThemeBorderColor);
+    border-radius: 8px;
+    background-color: var(--black30a);
+    line-height: 1.4;
+}
+#omv_download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+@media (max-width: 480px) {
+    .omv-panel {
+        padding: 10px;
+        gap: 12px;
+    }
+    .omv-section {
+        padding: 12px;
+    }
+    .omv-actions {
+        grid-template-columns: 1fr;
+    }
+}
 code { word-break: break-all; }
