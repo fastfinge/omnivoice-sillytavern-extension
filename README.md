@@ -2,8 +2,7 @@
 
 ## disclaimers
 
-* this is mostly AI code I hacked together in an afternoon. While I'm comfortable working on back-end stuff in Python or C#, I don't do JavaScript
-* I am completely blind and use a screen reader; the interface looks however the AI decided it should look
+* I am completely blind and use a screen reader; the interface looks however it looks by default
 
 This extension registers **OmniVoice** as a TTS provider inside SillyTavern's built-in TTS extension so it can be used for:
 - character voice maps,
