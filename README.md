@@ -31,3 +31,11 @@ new voices don't show up unless you:
 * force refresh the page with control+f5
 
 Why? Who knows! PR's are accepted!
+
+## Hive mirror
+
+This repository is also published on Hive, a git forge on Freenet: http://127.0.0.1:7509/v1/contract/web/AqiX61ZEVgTVWudkbTqDv8w57vsQ24ZhjytEGVwzas7A/#/h/FB5tNuSq23W7MxBPhnJkne8zCPVoXtL5AmHvyZ7is2sW/omnivoice-sillytavern-extension
+
+Clone it from the Freenet network with:
+
+    git clone hive://FB5tNuSq23W7MxBPhnJkne8zCPVoXtL5AmHvyZ7is2sW/omnivoice-sillytavern-extension
